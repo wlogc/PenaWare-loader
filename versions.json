@@ -1,0 +1,16 @@
+{   
+    "release":{
+        "name":"Release",
+        "version":"1.21.11",
+        "cheat_version":"2.4-release",
+        "download":"https://",
+        "hashes":["123","123"]
+    },
+    "beta":{
+        "name":"Beta",
+        "game_version":"1.21.11",
+        "cheat_version":"2.4-beta",
+        "download":"https://",
+        "hashes":["123","123"]
+    }
+}
